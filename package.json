@@ -1,0 +1,15 @@
+{
+  "name": "hota-faq",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Offline Markdown FAQ suggestions for human review",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check index.js && node --check cli.js && node --check test/desk.test.js"
+  }
+}
